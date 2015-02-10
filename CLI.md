@@ -1,5 +1,7 @@
 Now that ``owtf_testing`` has been installed, you must be able to run the test suites.
 
+**Note:** Until the custom profiles are fixed in OWTF, you MUST run the test suites with the same rights as the highest instance of OWTF you ran previously. For instance, if you ran OWTF with root privilege, you MUST run the test suites with root privilege as well.
+
 # Help
 
 ```bash
